@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "AegisGeo AI — Disaster Assessment & Emergency Response",
+  "short_name": "AegisGeo AI",
+  "description": "Agentic AI-powered disaster assessment, photogrammetric UAV georeferencing, and emergency response platform aligned with ISRO DMSP.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#080C14",
+  "background_color": "#080C14",
+  "categories": ["utilities", "navigation", "productivity"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

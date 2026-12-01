@@ -1,0 +1,11 @@
+{
+  "name": "AegisGeo AI",
+  "description": "Agentic AI-powered disaster assessment and emergency response PWA & command center aligned with ISRO DMSP and powered by Gemini API, Google ADK, Google Maps, Earth AI, LiteRT, and Firebase.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
